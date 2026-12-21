@@ -1,0 +1,27 @@
+# big inputs (downloaded, never committed)
+assets/
+output/
+renders/
+
+# binary models and textures
+*.glb
+*.gltf
+*.bin
+*.exr
+*.hdr
+*.ktx2
+*.jpg
+*.jpeg
+*.mp4
+*.mov
+*.wav
+*.ogg
+
+# python
+__pycache__/
+*.pyc
+
+# secrets and local settings
+.env
+.env.*
+*.log

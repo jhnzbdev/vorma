@@ -1,0 +1,2245 @@
+{
+ "version": 2,
+ "render": {
+  "resolution": [
+   1920,
+   1080
+  ],
+  "fps": 24,
+  "duration": 7.13,
+  "background": "environment",
+  "camera": "kcam"
+ },
+ "images": {
+  "wall_diff": {
+   "file": "$TEX/beige_wall_001_diff_2k.jpg",
+   "color_space": "sRGB",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "wall_nor": {
+   "file": "$TEX/beige_wall_001_nor_gl_2k.jpg",
+   "color_space": "Non-Color",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "wall_rough": {
+   "file": "$TEX/beige_wall_001_rough_2k.jpg",
+   "color_space": "Non-Color",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "floor_diff": {
+   "file": "$TEX/wood_floor_diff_2k.jpg",
+   "color_space": "sRGB",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "floor_nor": {
+   "file": "$TEX/wood_floor_nor_gl_2k.jpg",
+   "color_space": "Non-Color",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "floor_rough": {
+   "file": "$TEX/wood_floor_rough_2k.jpg",
+   "color_space": "Non-Color",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "deck_diff": {
+   "file": "$TEX/wood_floor_deck_diff_2k.jpg",
+   "color_space": "sRGB",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "deck_nor": {
+   "file": "$TEX/wood_floor_deck_nor_gl_2k.jpg",
+   "color_space": "Non-Color",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "deck_rough": {
+   "file": "$TEX/wood_floor_deck_rough_2k.jpg",
+   "color_space": "Non-Color",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "brick_diff": {
+   "file": "$TEX/brick_wall_001_diffuse_2k.jpg",
+   "color_space": "sRGB",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "brick_nor": {
+   "file": "$TEX/brick_wall_001_nor_gl_2k.jpg",
+   "color_space": "Non-Color",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "brick_rough": {
+   "file": "$TEX/brick_wall_001_rough_2k.jpg",
+   "color_space": "Non-Color",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "grass_diff": {
+   "file": "$TEX/leafy_grass_diff_2k.jpg",
+   "color_space": "sRGB",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "grass_nor": {
+   "file": "$TEX/leafy_grass_nor_gl_2k.jpg",
+   "color_space": "Non-Color",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "grass_rough": {
+   "file": "$TEX/leafy_grass_rough_2k.jpg",
+   "color_space": "Non-Color",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "carpet_diff": {
+   "file": "$TEX/dirty_carpet_diff_2k.jpg",
+   "color_space": "sRGB",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "carpet_nor": {
+   "file": "$TEX/dirty_carpet_nor_gl_2k.jpg",
+   "color_space": "Non-Color",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "carpet_rough": {
+   "file": "$TEX/dirty_carpet_rough_2k.jpg",
+   "color_space": "Non-Color",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "sofa_diff": {
+   "file": "$TEX/Sofa_01_diff_2k.jpg",
+   "color_space": "sRGB",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "sofa_nor": {
+   "file": "$TEX/Sofa_01_nor_gl_2k.jpg",
+   "color_space": "Non-Color",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "environment_image": {
+   "color_space": "Linear Rec.709",
+   "file": "$TEX/meadow_2_2k.hdr",
+   "wrap_t": "clamp_to_edge"
+  },
+  "environment_lighting_weight": {
+   "color_space": "Non-Color",
+   "file": "$TEX/sky_env.exr",
+   "wrap_t": "clamp_to_edge"
+  },
+  "marble_diff": {
+   "file": "$TEX/marble_01_diffuse_2k.jpg",
+   "color_space": "sRGB",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "marble_nor": {
+   "file": "$TEX/marble_01_nor_gl_2k.jpg",
+   "color_space": "Non-Color",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "marble_arm": {
+   "file": "$TEX/marble_01_arm_2k.jpg",
+   "color_space": "Non-Color",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "cabwood_diff": {
+   "file": "$TEX/kitchen_wood_diffuse_2k.jpg",
+   "color_space": "sRGB",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "cabwood_nor": {
+   "file": "$TEX/kitchen_wood_nor_gl_2k.jpg",
+   "color_space": "Non-Color",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  },
+  "cabwood_arm": {
+   "file": "$TEX/kitchen_wood_arm_2k.jpg",
+   "color_space": "Non-Color",
+   "wrap_s": "repeat",
+   "wrap_t": "repeat"
+  }
+ },
+ "materials": {
+  "camopt": {
+   "program": "std/camera",
+   "inputs": {
+    "lens": 20.0,
+    "clip_start": 0.05,
+    "clip_end": 300
+   }
+  },
+  "wall_tex": {
+   "program": "pbr_tiled",
+   "inputs": {
+    "base_map": {
+     "image": "wall_diff"
+    },
+    "normal_map": {
+     "image": "wall_nor"
+    },
+    "rough_map": {
+     "image": "wall_rough"
+    },
+    "uv_scale": [
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "normal_strength": 0.5,
+    "specular_weight": 0.4,
+    "rough_min": 0.7,
+    "rough_max": 1.0
+   }
+  },
+  "ceil_tex": {
+   "program": "pbr_tiled",
+   "inputs": {
+    "base_map": {
+     "image": "wall_diff"
+    },
+    "normal_map": {
+     "image": "wall_nor"
+    },
+    "rough_map": {
+     "image": "wall_rough"
+    },
+    "uv_scale": [
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "normal_strength": 0.3,
+    "specular_weight": 0.3,
+    "rough_min": 0.85,
+    "rough_max": 1.0
+   }
+  },
+  "floor_tex": {
+   "program": "pbr_tiled",
+   "inputs": {
+    "base_map": {
+     "image": "floor_diff"
+    },
+    "normal_map": {
+     "image": "floor_nor"
+    },
+    "rough_map": {
+     "image": "floor_rough"
+    },
+    "uv_scale": [
+     0.30303030303030304,
+     0.30303030303030304
+    ],
+    "normal_strength": 0.75,
+    "specular_weight": 0.85,
+    "rough_min": 0.26,
+    "rough_max": 0.66
+   }
+  },
+  "stair_tex": {
+   "program": "pbr_tiled",
+   "inputs": {
+    "base_map": {
+     "image": "floor_diff"
+    },
+    "normal_map": {
+     "image": "floor_nor"
+    },
+    "rough_map": {
+     "image": "floor_rough"
+    },
+    "uv_scale": [
+     0.30303030303030304,
+     0.30303030303030304
+    ],
+    "normal_strength": 0.6,
+    "specular_weight": 0.8,
+    "rough_min": 0.3,
+    "rough_max": 0.8
+   }
+  },
+  "deck_tex": {
+   "program": "pbr_tiled",
+   "inputs": {
+    "base_map": {
+     "image": "deck_diff"
+    },
+    "normal_map": {
+     "image": "deck_nor"
+    },
+    "rough_map": {
+     "image": "deck_rough"
+    },
+    "uv_scale": [
+     0.5,
+     0.5
+    ],
+    "normal_strength": 0.9,
+    "specular_weight": 0.8,
+    "rough_min": 0.42,
+    "rough_max": 0.88
+   }
+  },
+  "brick_tex": {
+   "program": "pbr_tiled",
+   "inputs": {
+    "base_map": {
+     "image": "brick_diff"
+    },
+    "normal_map": {
+     "image": "brick_nor"
+    },
+    "rough_map": {
+     "image": "brick_rough"
+    },
+    "uv_scale": [
+     0.4166666666666667,
+     0.4166666666666667
+    ],
+    "normal_strength": 1.0,
+    "specular_weight": 0.65,
+    "rough_min": 0.55,
+    "rough_max": 1.0
+   }
+  },
+  "rug_tex": {
+   "program": "pbr_tiled",
+   "inputs": {
+    "base_map": {
+     "image": "carpet_diff"
+    },
+    "normal_map": {
+     "image": "carpet_nor"
+    },
+    "rough_map": {
+     "image": "carpet_rough"
+    },
+    "uv_scale": [
+     0.625,
+     0.625
+    ],
+    "normal_strength": 1.0,
+    "specular_weight": 1.0,
+    "rough_min": 0.8,
+    "rough_max": 1.0
+   }
+  },
+  "sofa_tex": {
+   "program": "std/openpbr",
+   "inputs": {
+    "base_color": {
+     "image": "sofa_diff"
+    },
+    "geometry_normal": {
+     "image": "sofa_nor"
+    },
+    "specular_roughness": 0.72,
+    "fuzz_weight": 0.32,
+    "fuzz_roughness": 0.62
+   }
+  },
+  "iron_mat": {
+   "program": "std/openpbr",
+   "inputs": {
+    "base_color": [
+     0.048,
+     0.046,
+     0.044
+    ],
+    "base_metalness": 0.9,
+    "specular_roughness": 0.36
+   }
+  },
+  "worktop": {
+   "program": "pbr_tiled",
+   "inputs": {
+    "base_map": {
+     "image": "marble_diff"
+    },
+    "normal_map": {
+     "image": "marble_nor"
+    },
+    "rough_map": {
+     "image": "marble_arm"
+    },
+    "uv_scale": [
+     0.45,
+     1.2
+    ],
+    "normal_strength": 0.35,
+    "specular_weight": 0.85,
+    "rough_min": 0.1,
+    "rough_max": 0.34
+   }
+  },
+  "cab_body": {
+   "program": "pbr_tiled",
+   "inputs": {
+    "base_map": {
+     "image": "cabwood_diff"
+    },
+    "normal_map": {
+     "image": "cabwood_nor"
+    },
+    "rough_map": {
+     "image": "cabwood_arm"
+    },
+    "uv_scale": [
+     1.3,
+     1.3
+    ],
+    "normal_strength": 0.6,
+    "specular_weight": 0.45,
+    "rough_min": 0.34,
+    "rough_max": 0.66
+   }
+  },
+  "cab_door": {
+   "program": "pbr_tiled",
+   "inputs": {
+    "base_map": {
+     "image": "cabwood_diff"
+    },
+    "normal_map": {
+     "image": "cabwood_nor"
+    },
+    "rough_map": {
+     "image": "cabwood_arm"
+    },
+    "uv_scale": [
+     1.0,
+     1.0
+    ],
+    "normal_strength": 0.7,
+    "specular_weight": 0.55,
+    "rough_min": 0.28,
+    "rough_max": 0.55,
+    "tint": [
+     0.94,
+     0.9,
+     0.84
+    ]
+   }
+  },
+  "cab_toe": {
+   "program": "std/openpbr",
+   "inputs": {
+    "base_color": [
+     0.055,
+     0.05,
+     0.046
+    ],
+    "specular_roughness": 0.6
+   }
+  },
+  "steel": {
+   "program": "std/openpbr",
+   "inputs": {
+    "base_color": [
+     0.62,
+     0.635,
+     0.645
+    ],
+    "base_metalness": 0.92,
+    "specular_roughness": 0.26
+   }
+  },
+  "steel_dark": {
+   "program": "std/openpbr",
+   "inputs": {
+    "base_color": [
+     0.2,
+     0.21,
+     0.22
+    ],
+    "base_metalness": 0.85,
+    "specular_roughness": 0.35
+   }
+  },
+  "fridge_enamel": {
+   "program": "std/openpbr",
+   "inputs": {
+    "base_color": [
+     0.855,
+     0.862,
+     0.86
+    ],
+    "base_metalness": 0.0,
+    "specular_roughness": 0.24,
+    "coat_weight": 0.25,
+    "coat_roughness": 0.12
+   }
+  },
+  "gap_dark": {
+   "program": "std/openpbr",
+   "inputs": {
+    "base_color": [
+     0.03,
+     0.03,
+     0.032
+    ],
+    "specular_roughness": 0.5
+   }
+  },
+  "kcamopt": {
+   "program": "std/camera",
+   "inputs": {
+    "lens": 18.0,
+    "clip_start": 0.05,
+    "clip_end": 500
+   }
+  }
+ },
+ "programs": {
+  "pbr_tiled": {
+   "file": "$SHELL/pbr_tiled.slang"
+  }
+ },
+ "composition": {
+  "space": "3d",
+  "view": {
+   "program": "std/agx",
+   "inputs": {
+    "exposure": -0.9,
+    "look": "base_contrast"
+   }
+  }
+ },
+ "nodes": [
+  {
+   "name": "world",
+   "type": "light",
+   "shape": "environment",
+   "material": {
+    "inputs": {
+     "image": {
+      "image": "environment_image"
+     },
+     "lighting_weight": {
+      "image": "environment_lighting_weight"
+     }
+    },
+    "program": "std/environment_image"
+   },
+   "energy": 1.0
+  },
+  {
+   "name": "sun",
+   "type": "light",
+   "shape": "sun",
+   "rotation": [
+    -0.25981507,
+    0.4118051,
+    0.0,
+    0.8734487
+   ],
+   "angle": 0.014973511,
+   "color": [
+    1.0,
+    0.887126,
+    0.75057524
+   ],
+   "energy": 10.176735
+  },
+  {
+   "name": "skyin_s",
+   "type": "light",
+   "shape": "rectangle",
+   "size": 7.1,
+   "size_y": 1.15,
+   "translation": [
+    0.0,
+    1.49,
+    6.4
+   ],
+   "target": [
+    0.0,
+    1.49,
+    0.0
+   ],
+   "energy": 420.0,
+   "color": [
+    0.86,
+    0.91,
+    1.0
+   ],
+   "visible_camera": false
+  },
+  {
+   "name": "skyin_n",
+   "type": "light",
+   "shape": "rectangle",
+   "size": 5.5,
+   "size_y": 1.15,
+   "translation": [
+    0.0,
+    1.49,
+    -6.4
+   ],
+   "target": [
+    0.0,
+    1.49,
+    0.0
+   ],
+   "energy": 300.0,
+   "color": [
+    0.86,
+    0.91,
+    1.0
+   ],
+   "visible_camera": false
+  },
+  {
+   "name": "skyin_e",
+   "type": "light",
+   "shape": "rectangle",
+   "size": 4.0,
+   "size_y": 1.15,
+   "translation": [
+    6.2,
+    1.49,
+    -1.8
+   ],
+   "target": [
+    0.0,
+    1.49,
+    -1.8
+   ],
+   "energy": 260.0,
+   "color": [
+    0.86,
+    0.91,
+    1.0
+   ],
+   "visible_camera": false
+  },
+  {
+   "name": "bounce",
+   "type": "light",
+   "shape": "ellipse",
+   "size": 7.0,
+   "translation": [
+    0.4,
+    0.05,
+    1.2
+   ],
+   "target": [
+    0.4,
+    2.72,
+    1.2
+   ],
+   "energy": 150.0,
+   "color": [
+    1.0,
+    0.94,
+    0.85
+   ],
+   "visible_camera": false
+  },
+  {
+   "name": "roomfill",
+   "type": "light",
+   "shape": "ellipse",
+   "size": 8.0,
+   "translation": [
+    0.5,
+    2.6,
+    1.0
+   ],
+   "target": [
+    0.5,
+    0.0,
+    1.0
+   ],
+   "energy": 220.0,
+   "color": [
+    1.0,
+    0.96,
+    0.91
+   ],
+   "visible_camera": false
+  },
+  {
+   "name": "cam",
+   "type": "camera",
+   "target": "aim",
+   "material": "camopt",
+   "translation": [
+    -0.62,
+    1.62,
+    4.28
+   ]
+  },
+  {
+   "name": "aim",
+   "type": "node",
+   "translation": [
+    1.6,
+    1.0,
+    1.6
+   ]
+  },
+  {
+   "name": "house",
+   "type": "asset",
+   "file": "$SHELL/house.glb",
+   "materials": {
+    "floor": "floor_tex",
+    "wall_int": "wall_tex",
+    "wall_ext": "wall_tex",
+    "deck": "deck_tex",
+    "stair": "stair_tex",
+    "iron": "iron_mat"
+   }
+  },
+  {
+   "name": "ceiling",
+   "type": "mesh",
+   "geometry": {
+    "std": "grid",
+    "size": [
+     8.24,
+     9.46
+    ],
+    "segments": [
+     1,
+     1
+    ]
+   },
+   "translation": [
+    0.0,
+    2.735,
+    0.0
+   ],
+   "scale": [
+    1,
+    -1,
+    1
+   ],
+   "materials": [
+    "ceil_tex"
+   ]
+  },
+  {
+   "name": "rug",
+   "type": "mesh",
+   "geometry": {
+    "std": "grid",
+    "size": [
+     3.1,
+     2.25
+    ],
+    "segments": [
+     1,
+     1
+    ]
+   },
+   "translation": [
+    2.35,
+    0.004,
+    1.9
+   ],
+   "materials": [
+    "rug_tex"
+   ]
+  },
+  {
+   "name": "sofa",
+   "type": "asset",
+   "file": "$SHELL/Sofa_01_packed.glb",
+   "translation": [
+    2.35,
+    0.0,
+    1.9
+   ],
+   "rotation": {
+    "euler": [
+     0,
+     2.75,
+     0
+    ]
+   },
+   "materials": {
+    "Sofa_01": "sofa_tex"
+   }
+  },
+  {
+   "name": "A_ceil",
+   "type": "light",
+   "shape": "rectangle",
+   "size": 5.0,
+   "size_y": 2.5,
+   "translation": [
+    -0.5,
+    2.62,
+    2.9
+   ],
+   "target": [
+    -0.5,
+    0.0,
+    2.9
+   ],
+   "energy": 470,
+   "color": [
+    1.0,
+    0.96,
+    0.9
+   ],
+   "visible_camera": false
+  },
+  {
+   "name": "A_bounce",
+   "type": "light",
+   "shape": "rectangle",
+   "size": 4.8,
+   "size_y": 2.4,
+   "translation": [
+    -0.4,
+    0.06,
+    2.6
+   ],
+   "target": [
+    -0.4,
+    2.6,
+    2.6
+   ],
+   "energy": 200,
+   "color": [
+    1.0,
+    0.93,
+    0.84
+   ],
+   "visible_camera": false
+  },
+  {
+   "name": "A_dining",
+   "type": "light",
+   "shape": "rectangle",
+   "size": 2.6,
+   "size_y": 1.3,
+   "translation": [
+    -2.8,
+    1.7,
+    3.2
+   ],
+   "target": [
+    -1.2,
+    1.5,
+    2.4
+   ],
+   "energy": 150,
+   "color": [
+    1.0,
+    0.95,
+    0.88
+   ],
+   "visible_camera": false
+  },
+  {
+   "name": "A_living",
+   "type": "light",
+   "shape": "rectangle",
+   "size": 3.6,
+   "size_y": 1.8,
+   "translation": [
+    2.2,
+    2.5,
+    1.4
+   ],
+   "target": [
+    2.2,
+    0.0,
+    1.4
+   ],
+   "energy": 200,
+   "color": [
+    1.0,
+    0.96,
+    0.9
+   ],
+   "visible_camera": false
+  },
+  {
+   "name": "B_ceil",
+   "type": "light",
+   "shape": "rectangle",
+   "size": 4.6,
+   "size_y": 2.3,
+   "translation": [
+    -2.1,
+    2.62,
+    1.15
+   ],
+   "target": [
+    -2.1,
+    0.0,
+    1.15
+   ],
+   "energy": 640,
+   "color": [
+    1.0,
+    0.96,
+    0.9
+   ],
+   "visible_camera": false
+  },
+  {
+   "name": "B_bounce",
+   "type": "light",
+   "shape": "rectangle",
+   "size": 4.4,
+   "size_y": 2.2,
+   "translation": [
+    -2.1,
+    0.06,
+    1.15
+   ],
+   "target": [
+    -2.1,
+    2.6,
+    1.15
+   ],
+   "energy": 250,
+   "color": [
+    1.0,
+    0.93,
+    0.84
+   ],
+   "visible_camera": false
+  },
+  {
+   "name": "B_south",
+   "type": "light",
+   "shape": "rectangle",
+   "size": 2.6,
+   "size_y": 1.3,
+   "translation": [
+    -2.1,
+    1.55,
+    2.6
+   ],
+   "target": [
+    -2.1,
+    1.45,
+    0.2
+   ],
+   "energy": 160,
+   "color": [
+    0.95,
+    0.97,
+    1.0
+   ],
+   "visible_camera": false
+  },
+  {
+   "name": "B_north",
+   "type": "light",
+   "shape": "rectangle",
+   "size": 2.2,
+   "size_y": 1.1,
+   "translation": [
+    -2.1,
+    1.6,
+    -1.05
+   ],
+   "target": [
+    -2.1,
+    1.5,
+    0.9
+   ],
+   "energy": 110,
+   "color": [
+    1.0,
+    0.97,
+    0.92
+   ],
+   "visible_camera": false
+  },
+  {
+   "name": "C_ceil",
+   "type": "light",
+   "shape": "rectangle",
+   "size": 3.4,
+   "size_y": 1.7,
+   "translation": [
+    -0.8,
+    2.6,
+    -2.4
+   ],
+   "target": [
+    -0.8,
+    0.0,
+    -2.4
+   ],
+   "energy": 330,
+   "color": [
+    1.0,
+    0.96,
+    0.9
+   ],
+   "visible_camera": false
+  },
+  {
+   "name": "C_bounce",
+   "type": "light",
+   "shape": "rectangle",
+   "size": 3.4,
+   "size_y": 1.7,
+   "translation": [
+    -0.7,
+    0.06,
+    -2.45
+   ],
+   "target": [
+    -0.7,
+    2.6,
+    -2.45
+   ],
+   "energy": 155,
+   "color": [
+    1.0,
+    0.93,
+    0.84
+   ],
+   "visible_camera": false
+  },
+  {
+   "name": "C_bed",
+   "type": "light",
+   "shape": "rectangle",
+   "size": 5.0,
+   "size_y": 2.5,
+   "translation": [
+    2.2,
+    2.58,
+    -3.3
+   ],
+   "target": [
+    2.2,
+    0.0,
+    -3.3
+   ],
+   "energy": 500,
+   "color": [
+    1.0,
+    0.96,
+    0.9
+   ],
+   "visible_camera": false
+  },
+  {
+   "name": "cab_band_0.600a",
+   "type": "mesh",
+   "geometry": "cab_band_0.600a",
+   "translation": [
+    -3.815,
+    0.479,
+    0.85
+   ],
+   "materials": [
+    "cab_body"
+   ]
+  },
+  {
+   "name": "cab_band_2.348b",
+   "type": "mesh",
+   "geometry": "cab_band_2.348b",
+   "translation": [
+    -3.815,
+    0.479,
+    1.949
+   ],
+   "materials": [
+    "cab_body"
+   ]
+  },
+  {
+   "name": "cab_band_1.100c",
+   "type": "mesh",
+   "geometry": "cab_band_1.100c",
+   "translation": [
+    -4.0525,
+    0.479,
+    1.325
+   ],
+   "materials": [
+    "cab_body"
+   ]
+  },
+  {
+   "name": "cab_band_1.100d",
+   "type": "mesh",
+   "geometry": "cab_band_1.100d",
+   "translation": [
+    -3.5625,
+    0.479,
+    1.325
+   ],
+   "materials": [
+    "cab_body"
+   ]
+  },
+  {
+   "name": "cab_band_1.100e",
+   "type": "mesh",
+   "geometry": "cab_band_1.100e",
+   "translation": [
+    -3.8,
+    0.4,
+    1.325
+   ],
+   "materials": [
+    "cab_body"
+   ]
+  },
+  {
+   "name": "cab_band_2.851",
+   "type": "mesh",
+   "geometry": "cab_band_2.851",
+   "translation": [
+    -3.815,
+    0.479,
+    3.0255
+   ],
+   "materials": [
+    "cab_body"
+   ]
+  },
+  {
+   "name": "cab_toe_N",
+   "type": "mesh",
+   "geometry": "cab_toe_N",
+   "translation": [
+    -3.78,
+    0.05,
+    1.474
+   ],
+   "materials": [
+    "cab_toe"
+   ]
+  },
+  {
+   "name": "cab_toe_S",
+   "type": "mesh",
+   "geometry": "cab_toe_S",
+   "translation": [
+    -3.78,
+    0.05,
+    3.0255
+   ],
+   "materials": [
+    "cab_toe"
+   ]
+  },
+  {
+   "name": "cab_end_N",
+   "type": "mesh",
+   "geometry": "cab_end_N",
+   "translation": [
+    -3.815,
+    0.428,
+    0.609
+   ],
+   "materials": [
+    "cab_body"
+   ]
+  },
+  {
+   "name": "cab_end_S",
+   "type": "mesh",
+   "geometry": "cab_end_S",
+   "translation": [
+    -3.815,
+    0.428,
+    3.191
+   ],
+   "materials": [
+    "cab_body"
+   ]
+  },
+  {
+   "name": "cab_door_N1",
+   "type": "mesh",
+   "geometry": "cab_door_N1",
+   "translation": [
+    -3.505,
+    0.4785,
+    0.8915
+   ],
+   "materials": [
+    "cab_door"
+   ]
+  },
+  {
+   "name": "cab_door_N2",
+   "type": "mesh",
+   "geometry": "cab_door_N2",
+   "translation": [
+    -3.505,
+    0.4785,
+    1.4745
+   ],
+   "materials": [
+    "cab_door"
+   ]
+  },
+  {
+   "name": "cab_door_N3",
+   "type": "mesh",
+   "geometry": "cab_door_N3",
+   "translation": [
+    -3.505,
+    0.4785,
+    2.0535
+   ],
+   "materials": [
+    "cab_door"
+   ]
+  },
+  {
+   "name": "cab_door_S1",
+   "type": "mesh",
+   "geometry": "cab_door_S1",
+   "translation": [
+    -3.505,
+    0.4785,
+    3.0255
+   ],
+   "materials": [
+    "cab_door"
+   ]
+  },
+  {
+   "name": "worktop_n",
+   "type": "mesh",
+   "geometry": "worktop_n",
+   "translation": [
+    0.0,
+    0.878,
+    0.0
+   ],
+   "rotation": {
+    "euler": [
+     1.5707963267948966,
+     0.0,
+     0.0
+    ]
+   },
+   "materials": [
+    "worktop"
+   ]
+  },
+  {
+   "name": "worktop_s",
+   "type": "mesh",
+   "geometry": "worktop_s",
+   "translation": [
+    0.0,
+    0.878,
+    0.0
+   ],
+   "rotation": {
+    "euler": [
+     1.5707963267948966,
+     0.0,
+     0.0
+    ]
+   },
+   "materials": [
+    "worktop"
+   ]
+  },
+  {
+   "name": "sink_walls",
+   "type": "mesh",
+   "geometry": "sink_walls",
+   "translation": [
+    0.0,
+    0.79,
+    0.0
+   ],
+   "rotation": {
+    "euler": [
+     1.5707963267948966,
+     0.0,
+     0.0
+    ]
+   },
+   "materials": [
+    "steel"
+   ]
+  },
+  {
+   "name": "sink_bottom",
+   "type": "mesh",
+   "geometry": "sink_bottom",
+   "translation": [
+    -3.8,
+    0.713,
+    1.325
+   ],
+   "materials": [
+    "steel"
+   ]
+  },
+  {
+   "name": "sink_drain",
+   "type": "mesh",
+   "geometry": "sink_drain",
+   "translation": [
+    -3.8,
+    0.729,
+    1.325
+   ],
+   "materials": [
+    "steel_dark"
+   ]
+  },
+  {
+   "name": "tap",
+   "type": "mesh",
+   "geometry": "tap",
+   "translation": [
+    -4.052,
+    0.9,
+    1.3250000000000002
+   ],
+   "materials": [
+    "steel"
+   ]
+  },
+  {
+   "name": "up_back",
+   "type": "mesh",
+   "geometry": "up_back",
+   "translation": [
+    -4.105,
+    1.8,
+    1.9
+   ],
+   "materials": [
+    "cab_body"
+   ]
+  },
+  {
+   "name": "up_top",
+   "type": "mesh",
+   "geometry": "up_top",
+   "translation": [
+    -3.925,
+    2.14,
+    1.9
+   ],
+   "materials": [
+    "cab_body"
+   ]
+  },
+  {
+   "name": "up_bot",
+   "type": "mesh",
+   "geometry": "up_bot",
+   "translation": [
+    -3.925,
+    1.46,
+    1.9
+   ],
+   "materials": [
+    "cab_body"
+   ]
+  },
+  {
+   "name": "up_side_n",
+   "type": "mesh",
+   "geometry": "up_side_n",
+   "translation": [
+    -3.925,
+    1.8,
+    0.71
+   ],
+   "materials": [
+    "cab_body"
+   ]
+  },
+  {
+   "name": "up_side_s",
+   "type": "mesh",
+   "geometry": "up_side_s",
+   "translation": [
+    -3.925,
+    1.8,
+    3.09
+   ],
+   "materials": [
+    "cab_body"
+   ]
+  },
+  {
+   "name": "up_shelf",
+   "type": "mesh",
+   "geometry": "up_shelf",
+   "translation": [
+    -3.9175,
+    1.799,
+    1.9
+   ],
+   "materials": [
+    "cab_body"
+   ]
+  },
+  {
+   "name": "up_bay_n",
+   "type": "mesh",
+   "geometry": "up_bay_n",
+   "translation": [
+    -3.925,
+    1.8,
+    1.061
+   ],
+   "materials": [
+    "cab_body"
+   ]
+  },
+  {
+   "name": "up_bay_s",
+   "type": "mesh",
+   "geometry": "up_bay_s",
+   "translation": [
+    -3.925,
+    1.8,
+    1.589
+   ],
+   "materials": [
+    "cab_body"
+   ]
+  },
+  {
+   "name": "up_door_a",
+   "type": "mesh",
+   "geometry": "up_door_a",
+   "translation": [
+    -3.725,
+    1.8,
+    0.885
+   ],
+   "materials": [
+    "cab_door"
+   ]
+  },
+  {
+   "name": "up_door_b",
+   "type": "mesh",
+   "geometry": "up_door_b",
+   "translation": [
+    -3.725,
+    1.8,
+    1.9525
+   ],
+   "materials": [
+    "cab_door"
+   ]
+  },
+  {
+   "name": "up_door_c",
+   "type": "mesh",
+   "geometry": "up_door_c",
+   "translation": [
+    -3.725,
+    1.8,
+    2.7125
+   ],
+   "materials": [
+    "cab_door"
+   ]
+  },
+  {
+   "name": "fridge",
+   "type": "mesh",
+   "geometry": "fridge",
+   "translation": [
+    -3.76,
+    0.925,
+    3.65
+   ],
+   "materials": [
+    "fridge_enamel"
+   ]
+  },
+  {
+   "name": "fridge_seam",
+   "type": "mesh",
+   "geometry": "fridge_seam",
+   "translation": [
+    -3.41,
+    1.219,
+    3.65
+   ],
+   "materials": [
+    "gap_dark"
+   ]
+  },
+  {
+   "name": "fridge_handle_a",
+   "type": "mesh",
+   "geometry": "fridge_handle_a",
+   "translation": [
+    -3.382,
+    0.965,
+    3.3699999999999997
+   ],
+   "materials": [
+    "steel"
+   ]
+  },
+  {
+   "name": "fridge_handle_b",
+   "type": "mesh",
+   "geometry": "fridge_handle_b",
+   "translation": [
+    -3.382,
+    1.505,
+    3.3699999999999997
+   ],
+   "materials": [
+    "steel"
+   ]
+  },
+  {
+   "name": "larder",
+   "type": "asset",
+   "file": "$ASSETS/drawer_cabinet_packed.glb",
+   "translation": [
+    -3.871,
+    0.0,
+    0.0295
+   ],
+   "rotation": {
+    "euler": [
+     0.0,
+     1.5707963267948966,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "range",
+   "type": "asset",
+   "file": "$ASSETS/electric_stove_packed.glb",
+   "translation": [
+    -3.815,
+    0.041,
+    2.5995
+   ],
+   "rotation": {
+    "euler": [
+     0.0,
+     1.5707963267948966,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "range_plinth",
+   "type": "mesh",
+   "geometry": "range_plinth",
+   "translation": [
+    -3.7875,
+    0.0205,
+    2.5995
+   ],
+   "materials": [
+    "cab_toe"
+   ]
+  },
+  {
+   "name": "fan",
+   "type": "asset",
+   "file": "$ASSETS/ceiling_fan_packed.glb",
+   "translation": [
+    -2.9,
+    2.72,
+    1.9
+   ]
+  },
+  {
+   "name": "kettle",
+   "type": "asset",
+   "file": "$ASSETS/vintage_electric_kettle_packed.glb",
+   "translation": [
+    -3.695,
+    0.9,
+    0.84
+   ]
+  },
+  {
+   "name": "jug",
+   "type": "asset",
+   "file": "$ASSETS/jug_01_packed.glb",
+   "translation": [
+    -3.665,
+    0.9,
+    1.7
+   ]
+  },
+  {
+   "name": "bowl",
+   "type": "asset",
+   "file": "$ASSETS/wooden_bowl_01_packed.glb",
+   "translation": [
+    -3.715,
+    0.9,
+    1.96
+   ]
+  },
+  {
+   "name": "pot",
+   "type": "asset",
+   "file": "$ASSETS/brass_pot_02_packed.glb",
+   "translation": [
+    -3.8,
+    0.9,
+    2.6
+   ]
+  },
+  {
+   "name": "pull_n1",
+   "type": "mesh",
+   "geometry": "pull_n1",
+   "translation": [
+    -3.475,
+    0.76,
+    1.138
+   ],
+   "materials": [
+    "steel"
+   ]
+  },
+  {
+   "name": "pull_n2",
+   "type": "mesh",
+   "geometry": "pull_n2",
+   "translation": [
+    -3.475,
+    0.76,
+    1.721
+   ],
+   "materials": [
+    "steel"
+   ]
+  },
+  {
+   "name": "pull_n3",
+   "type": "mesh",
+   "geometry": "pull_n3",
+   "translation": [
+    -3.475,
+    0.76,
+    2.296
+   ],
+   "materials": [
+    "steel"
+   ]
+  },
+  {
+   "name": "pull_s1",
+   "type": "mesh",
+   "geometry": "pull_s1",
+   "translation": [
+    -3.475,
+    0.76,
+    3.155
+   ],
+   "materials": [
+    "steel"
+   ]
+  },
+  {
+   "name": "up_pull_a",
+   "type": "mesh",
+   "geometry": "up_pull_a",
+   "translation": [
+    -3.697,
+    1.505,
+    0.885
+   ],
+   "rotation": {
+    "euler": [
+     1.5707963267948966,
+     0.0,
+     0.0
+    ]
+   },
+   "materials": [
+    "steel"
+   ]
+  },
+  {
+   "name": "up_pull_b",
+   "type": "mesh",
+   "geometry": "up_pull_b",
+   "translation": [
+    -3.697,
+    1.505,
+    1.9525
+   ],
+   "rotation": {
+    "euler": [
+     1.5707963267948966,
+     0.0,
+     0.0
+    ]
+   },
+   "materials": [
+    "steel"
+   ]
+  },
+  {
+   "name": "up_pull_c",
+   "type": "mesh",
+   "geometry": "up_pull_c",
+   "translation": [
+    -3.697,
+    1.505,
+    2.7125
+   ],
+   "rotation": {
+    "euler": [
+     1.5707963267948966,
+     0.0,
+     0.0
+    ]
+   },
+   "materials": [
+    "steel"
+   ]
+  },
+  {
+   "name": "kcam",
+   "type": "camera",
+   "translation": [
+    -0.9,
+    1.45,
+    4.48
+   ],
+   "target": "kaim",
+   "material": "kcamopt"
+  },
+  {
+   "name": "kaim",
+   "type": "node",
+   "translation": [
+    -3.98,
+    1.06,
+    0.15
+   ]
+  }
+ ],
+ "geometry": {
+  "cab_band_0.600a": {
+   "std": "box",
+   "size": [
+    0.6,
+    0.758,
+    0.5
+   ]
+  },
+  "cab_band_2.348b": {
+   "std": "box",
+   "size": [
+    0.6,
+    0.758,
+    0.798
+   ]
+  },
+  "cab_band_1.100c": {
+   "std": "box",
+   "size": [
+    0.125,
+    0.758,
+    0.45
+   ]
+  },
+  "cab_band_1.100d": {
+   "std": "box",
+   "size": [
+    0.095,
+    0.758,
+    0.45
+   ]
+  },
+  "cab_band_1.100e": {
+   "std": "box",
+   "size": [
+    0.38,
+    0.6,
+    0.45
+   ]
+  },
+  "cab_band_2.851": {
+   "std": "box",
+   "size": [
+    0.6,
+    0.758,
+    0.349
+   ]
+  },
+  "cab_toe_N": {
+   "std": "box",
+   "size": [
+    0.53,
+    0.1,
+    1.748
+   ]
+  },
+  "cab_toe_S": {
+   "std": "box",
+   "size": [
+    0.53,
+    0.1,
+    0.349
+   ]
+  },
+  "cab_end_N": {
+   "std": "box",
+   "size": [
+    0.6,
+    0.856,
+    0.018
+   ]
+  },
+  "cab_end_S": {
+   "std": "box",
+   "size": [
+    0.6,
+    0.856,
+    0.018
+   ]
+  },
+  "cab_door_N1": {
+   "std": "box",
+   "size": [
+    0.02,
+    0.747,
+    0.575
+   ]
+  },
+  "cab_door_N2": {
+   "std": "box",
+   "size": [
+    0.02,
+    0.747,
+    0.575
+   ]
+  },
+  "cab_door_N3": {
+   "std": "box",
+   "size": [
+    0.02,
+    0.747,
+    0.567
+   ]
+  },
+  "cab_door_S1": {
+   "std": "box",
+   "size": [
+    0.02,
+    0.747,
+    0.341
+   ]
+  },
+  "worktop_n": {
+   "std": "extrude",
+   "outline": [
+    [
+     -4.115,
+     0.58
+    ],
+    [
+     -3.465,
+     0.58
+    ],
+    [
+     -3.465,
+     2.348
+    ],
+    [
+     -4.115,
+     2.348
+    ]
+   ],
+   "depth": 0.044,
+   "holes": [
+    [
+     [
+      -3.99,
+      1.1
+     ],
+     [
+      -3.61,
+      1.1
+     ],
+     [
+      -3.61,
+      1.55
+     ],
+     [
+      -3.99,
+      1.55
+     ]
+    ]
+   ]
+  },
+  "worktop_s": {
+   "std": "extrude",
+   "outline": [
+    [
+     -4.115,
+     2.851
+    ],
+    [
+     -3.465,
+     2.851
+    ],
+    [
+     -3.465,
+     3.22
+    ],
+    [
+     -4.115,
+     3.22
+    ]
+   ],
+   "depth": 0.044
+  },
+  "sink_walls": {
+   "std": "extrude",
+   "outline": [
+    [
+     -3.99,
+     1.1
+    ],
+    [
+     -3.61,
+     1.1
+    ],
+    [
+     -3.61,
+     1.55
+    ],
+    [
+     -3.99,
+     1.55
+    ]
+   ],
+   "depth": 0.18,
+   "holes": [
+    [
+     [
+      -3.974,
+      1.116
+     ],
+     [
+      -3.626,
+      1.116
+     ],
+     [
+      -3.626,
+      1.534
+     ],
+     [
+      -3.974,
+      1.534
+     ]
+    ]
+   ]
+  },
+  "sink_bottom": {
+   "std": "box",
+   "size": [
+    0.348,
+    0.026,
+    0.418
+   ]
+  },
+  "sink_drain": {
+   "std": "cylinder",
+   "radius": 0.046,
+   "height": 0.006,
+   "segments": 24
+  },
+  "tap": {
+   "std": "sweep",
+   "profile": [
+    [
+     0.016,
+     0.0
+    ],
+    [
+     0.01442,
+     0.00694
+    ],
+    [
+     0.00998,
+     0.01251
+    ],
+    [
+     0.00356,
+     0.0156
+    ],
+    [
+     -0.00356,
+     0.0156
+    ],
+    [
+     -0.00998,
+     0.01251
+    ],
+    [
+     -0.01442,
+     0.00694
+    ],
+    [
+     -0.016,
+     0.0
+    ],
+    [
+     -0.01442,
+     -0.00694
+    ],
+    [
+     -0.00998,
+     -0.01251
+    ],
+    [
+     -0.00356,
+     -0.0156
+    ],
+    [
+     0.00356,
+     -0.0156
+    ],
+    [
+     0.00998,
+     -0.01251
+    ],
+    [
+     0.01442,
+     -0.00694
+    ]
+   ],
+   "path": [
+    [
+     0,
+     0.0,
+     0
+    ],
+    [
+     0,
+     0.29,
+     0
+    ],
+    [
+     0.05,
+     0.33,
+     0
+    ],
+    [
+     0.14,
+     0.33,
+     0
+    ],
+    [
+     0.175,
+     0.285,
+     0
+    ]
+   ],
+   "scale": 1.0,
+   "caps": true
+  },
+  "up_back": {
+   "std": "box",
+   "size": [
+    0.02,
+    0.7,
+    2.4
+   ]
+  },
+  "up_top": {
+   "std": "box",
+   "size": [
+    0.38,
+    0.02,
+    2.4
+   ]
+  },
+  "up_bot": {
+   "std": "box",
+   "size": [
+    0.38,
+    0.02,
+    2.4
+   ]
+  },
+  "up_side_n": {
+   "std": "box",
+   "size": [
+    0.38,
+    0.7,
+    0.02
+   ]
+  },
+  "up_side_s": {
+   "std": "box",
+   "size": [
+    0.38,
+    0.7,
+    0.02
+   ]
+  },
+  "up_shelf": {
+   "std": "box",
+   "size": [
+    0.355,
+    0.018,
+    2.36
+   ]
+  },
+  "up_bay_n": {
+   "std": "box",
+   "size": [
+    0.38,
+    0.7,
+    0.018
+   ]
+  },
+  "up_bay_s": {
+   "std": "box",
+   "size": [
+    0.38,
+    0.7,
+    0.018
+   ]
+  },
+  "up_door_a": {
+   "std": "box",
+   "size": [
+    0.02,
+    0.692,
+    0.362
+   ]
+  },
+  "up_door_b": {
+   "std": "box",
+   "size": [
+    0.02,
+    0.692,
+    0.737
+   ]
+  },
+  "up_door_c": {
+   "std": "box",
+   "size": [
+    0.02,
+    0.692,
+    0.767
+   ]
+  },
+  "fridge": {
+   "std": "rounded_box",
+   "size": [
+    0.7,
+    1.85,
+    0.7
+   ],
+   "radius": 0.03,
+   "segments": 4
+  },
+  "fridge_seam": {
+   "std": "box",
+   "size": [
+    0.006,
+    0.014,
+    0.67
+   ]
+  },
+  "fridge_handle_a": {
+   "std": "cylinder",
+   "radius": 0.013,
+   "height": 0.37,
+   "segments": 12
+  },
+  "fridge_handle_b": {
+   "std": "cylinder",
+   "radius": 0.013,
+   "height": 0.43,
+   "segments": 12
+  },
+  "range_plinth": {
+   "std": "box",
+   "size": [
+    0.635,
+    0.041,
+    0.483
+   ]
+  },
+  "pull_n1": {
+   "std": "cylinder",
+   "radius": 0.008,
+   "height": 0.16,
+   "segments": 10
+  },
+  "pull_n2": {
+   "std": "cylinder",
+   "radius": 0.008,
+   "height": 0.16,
+   "segments": 10
+  },
+  "pull_n3": {
+   "std": "cylinder",
+   "radius": 0.008,
+   "height": 0.16,
+   "segments": 10
+  },
+  "pull_s1": {
+   "std": "cylinder",
+   "radius": 0.008,
+   "height": 0.16,
+   "segments": 10
+  },
+  "up_pull_a": {
+   "std": "cylinder",
+   "radius": 0.007,
+   "height": 0.27,
+   "segments": 10
+  },
+  "up_pull_b": {
+   "std": "cylinder",
+   "radius": 0.007,
+   "height": 0.645,
+   "segments": 10
+  },
+  "up_pull_c": {
+   "std": "cylinder",
+   "radius": 0.007,
+   "height": 0.675,
+   "segments": 10
+  }
+ }
+}
